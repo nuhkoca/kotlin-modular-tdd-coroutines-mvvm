@@ -23,7 +23,7 @@ object Versions {
     const val lifecycle = "2.11.1"
 
     // DI
-    const val dagger = "2.60.1"
+    const val dagger = "2.61"
     const val javax = "10.0-b28"
 
     // Glide
