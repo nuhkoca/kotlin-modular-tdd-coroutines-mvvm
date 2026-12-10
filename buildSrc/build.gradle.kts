@@ -16,7 +16,7 @@ object PluginVersions {
     const val ben_manes = "0.54.0"
     const val spotless = "8.12.0"
     const val detekt = "1.23.8"
-    const val ktlint = "15.0.0"
+    const val ktlint = "15.0.1"
     const val dokka = "2.3.1"
 }
 
